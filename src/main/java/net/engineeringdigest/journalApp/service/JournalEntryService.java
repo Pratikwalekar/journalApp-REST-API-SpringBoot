@@ -27,8 +27,18 @@ public class JournalEntryService {
         return journalEntryRepository.findAll();
     }
 
-//    public Optional<JournalEntry> findById(ObjectId id){
-//        return journalEntryRepository.findById(id);
-//    }
+    public Optional<JournalEntry> findById(ObjectId id){
+        return journalEntryRepository.findById(id);
+    }
+
+
+    public boolean deleteById(ObjectId id){
+        journalEntryRepository.deleteById(id);
+        return true;
+    }
+
+
+
+
 
 }
